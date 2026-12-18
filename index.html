@@ -3,7 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="description" content="Turn any PDF into an audiobook with natural voices — privately, on your phone. No account needed." />
+    <title>Flybook — Free PDF to Audiobook Converter with Natural AI Voices</title>
+    <meta name="description" content="Turn any PDF into an audiobook for free. Natural AI voices read your documents aloud, right on your device — no account, no uploads, works offline. Highlight, take notes and study." />
+    <link rel="canonical" href="https://flybookapp.in/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Chayan Panchal" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Flybook" />
+    <meta property="og:url" content="https://flybookapp.in/" />
+    <meta property="og:title" content="Flybook — Turn any PDF into an audiobook" />
+    <meta property="og:description" content="Natural AI voices read your PDFs aloud, made on your device. Free, private, no account, works offline." />
+    <meta property="og:image" content="https://flybookapp.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Flybook: Turn any PDF into an audiobook" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Flybook — Turn any PDF into an audiobook" />
+    <meta name="twitter:description" content="Natural AI voices read your PDFs aloud, made on your device. Free, private, no account, works offline." />
+    <meta name="twitter:image" content="https://flybookapp.in/og-image.png" />
+
     <meta name="theme-color" content="#f4efe2" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0f1a14" media="(prefers-color-scheme: dark)" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -12,10 +32,77 @@
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
     <link rel="manifest" href="./manifest.webmanifest" />
-    <title>Flybook</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "@id": "https://flybookapp.in/#app",
+            "name": "Flybook",
+            "url": "https://flybookapp.in/",
+            "description": "Turn any PDF into an audiobook with natural AI voices generated on your device. No account, no uploads, works offline, with highlights, notes and study tools.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any (web browser)",
+            "browserRequirements": "Requires a modern web browser",
+            "image": "https://flybookapp.in/og-image.png",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "featureList": [
+              "PDF to audiobook conversion",
+              "Natural neural text-to-speech voices",
+              "Runs on your device, nothing uploaded",
+              "Works offline",
+              "Highlights, notes and bookmarks",
+              "Export notes to Markdown, JSON or CSV"
+            ],
+            "author": { "@type": "Person", "name": "Chayan Panchal", "url": "https://github.com/akatetron" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Flybook free?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Flybook is free to use and needs no account." }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my PDFs uploaded to a server?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. Flybook reads and narrates your PDF inside your browser. The document never leaves your device." }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Flybook work offline?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. Once a chapter is prepared, it plays without an internet connection." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I take notes while listening?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can highlight sentences, add notes and bookmarks, and export them to Markdown, JSON or CSV with page references." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown to search engines and until the app loads; React replaces it. -->
+      <main style="max-width:640px;margin:15vh auto;padding:0 20px;font-family:system-ui,sans-serif;color:#16241b;text-align:center">
+        <h1>Turn any PDF into an audiobook</h1>
+        <p>Flybook is a free PDF to audiobook converter. Natural AI voices read your documents aloud, made on your device, so nothing is ever uploaded.</p>
+        <ul style="list-style:none;padding:0;line-height:1.8">
+          <li><strong>Private:</strong> no account, no uploads, no server.</li>
+          <li><strong>Natural voices:</strong> neural text-to-speech generated in your browser.</li>
+          <li><strong>Works offline:</strong> prepared chapters play anywhere.</li>
+          <li><strong>Study tools:</strong> highlight, take notes, bookmark and export.</li>
+        </ul>
+        <noscript><p>Flybook needs JavaScript to run. Please enable it to listen to your PDFs.</p></noscript>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
