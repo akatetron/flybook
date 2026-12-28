@@ -89,20 +89,14 @@
     </script>
   </head>
   <body>
-    <div id="root">
-      <!-- Shown to search engines and until the app loads; React replaces it. -->
-      <main style="max-width:640px;margin:15vh auto;padding:0 20px;font-family:system-ui,sans-serif;color:#16241b;text-align:center">
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width:640px;margin:15vh auto;padding:0 20px;font-family:system-ui,sans-serif;text-align:center">
         <h1>Turn any PDF into an audiobook</h1>
-        <p>Flybook is a free PDF to audiobook converter. Natural AI voices read your documents aloud, made on your device, so nothing is ever uploaded.</p>
-        <ul style="list-style:none;padding:0;line-height:1.8">
-          <li><strong>Private:</strong> no account, no uploads, no server.</li>
-          <li><strong>Natural voices:</strong> neural text-to-speech generated in your browser.</li>
-          <li><strong>Works offline:</strong> prepared chapters play anywhere.</li>
-          <li><strong>Study tools:</strong> highlight, take notes, bookmark and export.</li>
-        </ul>
-        <noscript><p>Flybook needs JavaScript to run. Please enable it to listen to your PDFs.</p></noscript>
+        <p>Flybook is a free PDF to audiobook converter. Natural AI voices read your documents aloud, made on your device, so nothing is ever uploaded. Private, works offline, with highlights, notes and study tools.</p>
+        <p>Flybook needs JavaScript to run. Please enable it to listen to your PDFs.</p>
       </main>
-    </div>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
